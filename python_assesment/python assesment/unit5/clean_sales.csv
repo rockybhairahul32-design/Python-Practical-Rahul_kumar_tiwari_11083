@@ -1,0 +1,17 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+1001,2025-01-01,South,Clothing,Oil,15.0,2180.0,32700.0
+1002,2025-01-04,East,Clothing,Phone,19.0,3155.0,59945.0
+1003,2025-01-07,West,Electronics,Rice,10.5,2332.0,24486.0
+1004,2025-01-10,West,Electronics,Rice,14.0,3905.0,54670.0
+1005,2025-01-13,North,Grocery,Oil,6.0,2690.0,16140.0
+1006,2025-01-16,North,Grocery,Shirt,11.0,3103.0,34133.0
+1007,2025-01-19,West,Grocery,Laptop,18.0,3886.0,69948.0
+1008,2025-01-22,West,Clothing,Shirt,10.5,4594.0,48237.0
+1009,2025-01-25,North,Grocery,Phone,14.0,2193.0,30702.0
+1010,2025-01-28,West,Electronics,Jeans,4.0,294.0,1176.0
+1011,2025-01-31,West,Clothing,Phone,7.0,3620.0,25340.0
+1012,2025-02-03,South,Electronics,Shirt,19.0,2690.0,51110.0
+1013,2025-02-06,South,Electronics,Rice,9.0,4373.0,39357.0
+1014,2025-02-09,West,Electronics,Rice,10.0,2350.0,23500.0
+1015,2025-02-12,South,Electronics,Phone,6.0,1903.0,11418.0
+1016,2025-02-15,South,Clothing,Oil,3.0,405.0,1215.0

@@ -1,0 +1,86 @@
+{
+    "threshold": 50,
+    "summary": {
+        "CSE": {
+            "count": 4,
+            "mean": 71.5
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 57.33
+        },
+        "Mech": {
+            "count": 3,
+            "mean": 58.0
+        },
+        "Civil": {
+            "count": 2,
+            "mean": 81.0
+        }
+    },
+    "students": [
+        {
+            "ID": 1,
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya",
+            "Branch": "CSE",
+            "Score": 92.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Kabir",
+            "Branch": "ECE",
+            "Score": 54.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Rohan",
+            "Branch": "Mech",
+            "Score": 71.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Isha",
+            "Branch": "ECE",
+            "Score": 83.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Neel",
+            "Branch": "Civil",
+            "Score": 67.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Tara",
+            "Branch": "Civil",
+            "Score": 95.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 11,
+            "Name": "Zoya",
+            "Branch": "Mech",
+            "Score": 58.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Yash",
+            "Branch": "CSE",
+            "Score": 76.0,
+            "Status": "Pass"
+        }
+    ]
+}
